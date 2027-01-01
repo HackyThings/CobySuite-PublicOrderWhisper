@@ -14,6 +14,14 @@
 -------------------------------------------------------------------------------
 PublicOrderWhisper.Data.Changelog = {
   {
+    version = "1.0.9",
+    title = "Patch 12.1.7",
+    date = "2026-12-31",
+    changed = {
+      "Updated for patch 12.1.7",
+    },
+  },
+  {
     version = "1.0.8",
     title = "Small fixes",
     date = "2026-10-25",

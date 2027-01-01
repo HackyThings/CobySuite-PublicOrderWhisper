@@ -4,6 +4,12 @@ All notable changes to Coby's Public Order Whisper are documented here. Format f
 
 ## [Unreleased]
 
+## [1.0.9] - 2026-12-31
+
+### Changed
+
+- Updated for World of Warcraft patch 12.1.7.
+
 ## [1.0.8] - 2026-10-25
 
 ### Fixed
@@ -139,7 +145,8 @@ Initial release of Public Order Whisper, built for World of Warcraft Midnight pa
 - Whispers that would run past WoW's 255-character limit with the item link are held back with a chat message instead of failing silently.
 - `/pow message <text>`, `/pow cooldown <seconds>`, `/pow test`, `/pow reset`, `/pow debug`, `/pow version`, `/pow help`.
 
-[Unreleased]: https://github.com/HackyThings/CobySuite-PublicOrderWhisper/compare/v1.0.8...HEAD
+[Unreleased]: https://github.com/HackyThings/CobySuite-PublicOrderWhisper/compare/v1.0.9...HEAD
+[1.0.9]: https://github.com/HackyThings/CobySuite-PublicOrderWhisper/releases/tag/v1.0.9
 [1.0.8]: https://github.com/HackyThings/CobySuite-PublicOrderWhisper/releases/tag/v1.0.8
 [1.0.7]: https://github.com/HackyThings/CobySuite-PublicOrderWhisper/releases/tag/v1.0.7
 [1.0.6]: https://github.com/HackyThings/CobySuite-PublicOrderWhisper/releases/tag/v1.0.6
